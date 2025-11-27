@@ -1,0 +1,118 @@
+name: uas_resvidespinam
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  http: ^0.13.3
+  shared_preferences: ^2.2.3
+  get: ^4.6.1
+  cached_network_image: ^3.2.3
+  provider: ^6.0.5
+  dio: ^5.8.0+1
+  url_launcher: ^6.2.5
+  image_picker: ^1.1.0
+  font_awesome_flutter: ^10.7.0
+  badges: ^3.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+  web:
+    generate: true
+    image_path: "assets/logo.png"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"
+  windows:
+    generate: true
+    image_path: "assets/logo.png"
+    icon_size: 48 # min:48, max:256, default: 48
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/profile.jpeg
+    - assets/slider1.jpg
+    - assets/slider2.jpg
+    - assets/slider3.jpg
+    - assets/slider4.jpg
+    - assets/slider5.jpg
+    - assets/event1.jpg
+    - assets/event2.jpg
+    - assets/event3.jpg
+    - assets/event4.jpg
+    - assets/artist1.jpg
+    - assets/artist2.jpg
+    - assets/artist3.jpg
+    - assets/artist4.jpg
+    - assets/artist5.jpg
+    - assets/artist6.jpg
+    - assets/artist7.jpg
+    - assets/artist8.jpg
+    - assets/artist9.jpg
+    - assets/artist10.jpg
+    - assets/artist11.jpg
+    - assets/artist12.jpg
+    - assets/artist13.jpg
+    - assets/artist14.jpg
+    - assets/artist15.jpg
+    - assets/artist16.jpg
+    - assets/artist17.jpg
+    - assets/artist18.jpg
+    - assets/artist19.jpg
+    - assets/artist20.jpg
+    - assets/pevent1.jpg
+    - assets/pevent2.jpg
+    - assets/pevent3.jpg
+    - assets/pevent4.jpg
+    - assets/pevent5.jpg
+    - assets/pevent6.jpg
+    - assets/pevent7.jpg
+    - assets/pevent8.jpg
+    - assets/pevent9.jpg
+    - assets/pevent11.png
+    - assets/pevent12.png
+    - assets/pevent13.png
+    - assets/pevent14.png
+    - assets/pevent15.png
+    - assets/pevent16.png
+    - assets/pevent17.png
+    - assets/pevent18.png
+    - assets/pevent19.png
+    - assets/banner1.jpg
+    - assets/banner2.jpg
+    - assets/banner3.jpg
+    - assets/banner4.jpg
+    - assets/seatplan1.jpg
+    - assets/seatplan3.png
+    - assets/seatplan4.jpg
+    - assets/instagram.jpeg
+    - assets/spotify.jpeg
